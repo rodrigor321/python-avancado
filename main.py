@@ -1,4 +1,4 @@
-"""""nome = "Rodrigo"
+nome = "Rodrigo"
 print("Ola", nome)
 
 #escreva na consola a mensagem "Ola Rodrigo" de tres formas diferentes
@@ -140,7 +140,7 @@ for i in range(5):
     
 #crie um programa que peca ao utilizador nomes ate ser inserido "0",
 # e mostre os nomes pedidos , deve mostrar um nome por linha
- nomes = []
+nomes = []
 while True:
     nome = input("Escreva um nome (ou 0 para sair): ")
     if nome == "0":
@@ -148,7 +148,7 @@ while True:
     nomes.append(nome)
     print("Nomes inseridos ")
 for nome in nomes:
-    print(nome)"""""
+    print(nome)
 
 
     
